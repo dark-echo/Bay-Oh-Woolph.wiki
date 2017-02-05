@@ -9,8 +9,8 @@
   5. Tables for tracking details of certain activities?
 * actions
   1. Automatically promote (role assignment and/or insignia mod) members when points go above threshold.
-  2. Automatically demote?
-  3. Automatically remove points over time?
+  2. Automatically demote? (make demotion threshold 75% of promotion threshold to avoid people with some activity flopping between two ranks?)
+  3. Automatically remove points over time? (requires some of the automatic tracking and self-reporting and stuff like that)
   4. Assign 1 point for any week that member talks in text?
   5. Assign 2 points for any week that member is active in voice channels?
   6. Self-reporting options?

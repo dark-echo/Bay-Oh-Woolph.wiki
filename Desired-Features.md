@@ -7,7 +7,7 @@
   3. A table with info about how many points each activity generates
   4. Events tables?
   5. Tables for tracking details of certain activities?
-* actions
+* point/rank/etc management
   1. Automatically promote (role assignment and/or insignia mod) members when points go above threshold.
   2. Automatically demote? (make demotion threshold 75% of promotion threshold to avoid people with some activity flopping between two ranks?)
   3. Automatically remove points over time? (requires some of the automatic tracking and self-reporting and stuff like that)
@@ -28,6 +28,13 @@
      * automatically remind about upcoming event?
      * Assign points for event participation?
   10. Some way for individuals to easily see their current points, rank, points to next rank, maybe even report on where points came from?
+* events/operations/missions management
+  1. An events system, allowing us to set up events/operations
+     * optionally: start time for event (also end) -- so handling both open-ended things (tournament) and specifically scheduled things is easy.
+     * "check in" to event
+     * automatically remind about upcoming event?
+     * Assign points for event participation?
+     * create text/voice channels with appropriate permissions for event?
 
 ### freiheit's vision of initial rollout
 The bare minimum to be functional

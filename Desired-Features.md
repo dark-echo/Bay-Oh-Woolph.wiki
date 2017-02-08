@@ -22,11 +22,6 @@
      * helping organizing an op
      * organizing an op entirely
   8. Need to be able to initially load some points in.
-  9. An events system, allowing us to set up events.
-     * optionally: start time for event (also end) -- so handling both open-ended things (tournament) and 
-     * "check in" to event
-     * automatically remind about upcoming event?
-     * Assign points for event participation?
   10. Some way for individuals to easily see their current points, rank, points to next rank, maybe even report on where points came from?
 * events/operations/missions management
   1. An events system, allowing us to set up events/operations

@@ -1,5 +1,8 @@
 ## What do we want this bot to do?
 
+### Manage ranks and points for ranks
+https://1drv.ms/x/s!AmKWyGwx6HmMjMlT0U7KZ74nroGEJg
+
 ### freiheit's vision
 * data structures
   1. A table tracking the current "points" for each member.
